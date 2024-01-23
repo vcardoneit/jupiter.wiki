@@ -8,6 +8,10 @@
 
  *  Installazione
       *  [Docker](Docker-Compose)
- *  Uso
-      *  [Sezione Donatori](Donatori)
-      *  [Sezione Donazioni](Donazioni)
+ *  Uso sezioni amministrative
+      *  [Donatori](Donatori)
+      *  [Donazioni](Donazioni)
+      *  [Idoneità](Idoneità)
+      *  [Prenotazioni](Prenotazioni)
+      *  [Avvisi](Avvisi)
+      *  [Statistiche](Statistiche)
