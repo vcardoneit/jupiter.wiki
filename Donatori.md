@@ -3,7 +3,7 @@
 
 ***
 
-## Aggiunta di un nuovo donatore
+## <a href="#addDon" id="addDon" name="addDon">Aggiunta di un nuovo donatore</a>
 
 Il pulsante "Aggiungi nuovo Donatore" aprirà un pop-up dove inserire i vari dati del donatore tra cui:
 | Dato | Descrizione |
@@ -40,13 +40,13 @@ Per qualsiasi dubbio e per prenotare la tua prossima donazione visita la nostra 
 
 ***
 
-## Modifica dati donatore
+## <a href="#modDati" id="modDati" name="modDati">Modifica dati donatore</a>
 
 Inserendo il numero della tessera del donatore e cliccando "Modifica Tessera" sarà possibile modificare tutti i dati del donatore.
 <br>(Il numero della tessera viene generato automaticamente dopo aver inserito il donatore)
 
 ***
 
-## Download tessera
+## <a href="#downloadTessera" id="downloadTessera" name="downloadTessera">Download tessera</a>
 
 Inserendo il numero della tessera del donatore e cliccando "Scarica Tessera" sarà possibile scaricare la tessera del donatore.
