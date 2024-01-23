@@ -1,5 +1,6 @@
 <h1 align="center">Sezione donatori</h1>
 <p align="center">Tramite questa sezione riusciamo a gestire i dati dei nostri donatori!</p>
+<p align="center"><img src="https://i.imgur.com/rmkolLd.png"></p>
 
 ***
 
