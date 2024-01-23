@@ -1,4 +1,6 @@
 ##  Wiki
 
- *  [Installazione](Docker-Compose)
+ *  Installazione
       *  [Docker](Docker-Compose)
+ *  Uso
+      *  [Sezione Donatori](Donatori)
