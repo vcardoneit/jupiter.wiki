@@ -1,5 +1,6 @@
 <h1 align="center">Sezione donazioni</h1>
 <p align="center">Tramite questa sezione riusciamo a gestire le donazioni!</p>
+<p align="center"><img src="https://i.imgur.com/ivYQMYb.png"></p>
 
 ***
 
