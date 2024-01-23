@@ -3,7 +3,7 @@
 
 ***
 
-## Aggiungere una donazione
+## <a href="#addDonz" id="addDonz" name="addDonz">Aggiungere una donazione</a>
 
 Il pulsante "Aggiungi Donazione" aprirà un pop-up dove inserire i vari dati della donazione tra cui:
 | Dato | Descrizione |
@@ -12,20 +12,20 @@ Il pulsante "Aggiungi Donazione" aprirà un pop-up dove inserire i vari dati del
 | `Data` | La data della donazione |
 | `Tipo Donazione` | `Sangue`, `Plasma`, `Piastrine` |
 
-## Modifica donazione
+## <a href="#modDonz" id="modDonz" name="modDonz">Modifica donazione</a>
 
 Inserendo l'ID della donazione e cliccando "Modifica Donazione" sarà possibile modificare i dati della donazione.
 <br><br>Inoltre, se il donatore ha scelto di ricevere digitalmente i referti, comparirà un'ulteriore campo "Referto" in cui caricare il file del referto in formato pdf, che verrà automaticamente rinominato seguendo il seguente format: ```Referto_NomeDonatore_CognomeDonatore_DataDonazione.pdf```
 
 ***
 
-## Storico donazioni
+## <a href="#strDonz" id="strDonz" name="strDonz">Storico donazioni</a>
 
 Inserendo il numero della tessera del donatore e cliccando "Storico Donazioni" sarà possibile visualizzare tutte le donazioni effettuate dal donatore.
 
 ***
 
-## Invio referti
+## <a href="#invRef" id="invRef" name="invRef">Invio referti</a>
 
 Per inviare il referto relativo alla donazione, sarà sufficiente modificare la donazione e caricare il referto nell'apposito campo.
 <br><br>Dopo aver salvato la modifica verrà inviata automaticamente un'email di notifica al donatore:
