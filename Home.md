@@ -16,3 +16,5 @@
       *  [Prenotazioni](Prenotazioni)
       *  [Avvisi](Avvisi)
       *  [Statistiche](Statistiche)
+ *  Uso lato donatore
+      *  [Homepage](Utente)
